@@ -68,4 +68,8 @@ python src/cli/cli.py backtest --symbol AAPL --strategy sma --start 2023-01-01
 
 ## License
 
-MIT
+No root project licence file was present in the reviewed repository revision. The README's previous MIT statement is not a substitute for a published licence grant. Until the owner selects and publishes a licence, do not assume that this repository grants general permission to use, modify or redistribute the project. See [licensing status](docs/LICENSING_STATUS.md).
+
+## Research and model-use limitations
+
+Model outputs are experimental forecasts, not guaranteed predictions or investment recommendations. Any reported predictive performance must be reproducible with documented data provenance, point-in-time data splits, leakage controls, baselines, transaction costs, slippage and uncertainty. Do not use unvalidated outputs as the sole basis for financial decisions.
