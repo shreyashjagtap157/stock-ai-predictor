@@ -17,5 +17,4 @@ pytest>=7.4.0
 # Optional performance optimizations
 # TA-Lib is optional and recommended if you can install its native deps
 # ta-lib
-pandas_ta>=0.3.14
 
